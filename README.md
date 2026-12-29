@@ -14,7 +14,7 @@ The objective minimizes integrated squared jerk:
 
 $$
 J = \sum_{k=1}^{s} \int_0^1
-\left[\left(x_k'''(\tau)\right)^2 + \left(y_k'''(\tau)\right)^2\right]\,d\tau.
+\left[\left(x_k'''(\tau)\right)^2 + \left(y_k'''(\tau)\right)^2\\right] d\tau
 $$
 
 Because jerk is linear in the polynomial coefficients, this becomes a convex quadratic program:
